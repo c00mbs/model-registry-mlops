@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "model-registry-mlops"
-version = "0.1.0"
-description = "Deterministic experiment tracking, model registry gates, drift detection, and canary rollback simulation."
+version = "0.3.0"
+description = "File-backed MLOps pipeline: schema-gated ingestion, deterministic training, registry lifecycle, drift/canary/rollback."
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Stephanie Coombs"}]

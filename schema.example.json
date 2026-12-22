@@ -1,0 +1,10 @@
+{
+  "name": "demo-features",
+  "version": "1",
+  "id_field": "id",
+  "label_field": "label",
+  "features": [
+    {"name": "x1", "type": "float", "min": -8.0, "max": 8.0},
+    {"name": "x2", "type": "float", "min": -8.0, "max": 8.0}
+  ]
+}
