@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-registry-mlops"
+version = "0.1.0"
+description = "Deterministic experiment tracking, model registry gates, drift detection, and canary rollback simulation."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Stephanie Coombs"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

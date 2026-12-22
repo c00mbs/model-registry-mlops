@@ -1,0 +1,13 @@
+{
+  "eval_thresholds": {
+    "accuracy": 0.8
+  },
+  "drift": {
+    "psi_threshold": 0.2,
+    "ks_threshold": 0.2
+  },
+  "canary": {
+    "traffic_percent": 10,
+    "max_regression": 0.02
+  }
+}

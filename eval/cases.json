@@ -1,0 +1,12 @@
+{
+  "label": "fictional synthetic distributions only; no real model or customer data",
+  "seed": 42,
+  "stable_cases": 20,
+  "shifted_cases": 20,
+  "sample_size": 400,
+  "shifts": [
+    0.8,
+    1.0,
+    1.2
+  ]
+}
